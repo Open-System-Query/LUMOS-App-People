@@ -1,0 +1,17 @@
+{
+  "id": "people",
+  "name": "People",
+  "version": "1.0.0",
+  "category": "Social",
+  "brandHex": "#7A2E58",
+  "permissions": [
+    "StorageFiles"
+  ],
+  "services": [
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.People.AppModule"
+}
